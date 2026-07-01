@@ -15,7 +15,7 @@
     "moduleResolution": "bundler",
     "resolveJsonModule": true,
     "isolatedModules": true,
-    "jsx": "preserve",
+    "jsx": "react-jsx",
     "incremental": true,
     "plugins": [
       {
@@ -27,7 +27,7 @@
         "./src/*"
       ],
       "react-router": [
-        "./src/app/utils/react-router-shim.tsx"
+        "./src/lib/react-router-shim.tsx"
       ],
       "figma:asset/*": [
         "./src/assets/*"

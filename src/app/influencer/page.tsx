@@ -1,6 +1,6 @@
 "use client";
 
-import InfluencerDashboard from "../pages/influencer/Dashboard";
+import InfluencerDashboard from "@/components/pages/influencer/Dashboard";
 
 export default function Page() {
   return <InfluencerDashboard />;

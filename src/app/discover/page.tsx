@@ -1,6 +1,6 @@
 "use client";
 
-import Discover from "../pages/Discover";
+import Discover from "@/components/pages/Discover";
 
 export default function Page() {
   return <Discover />;

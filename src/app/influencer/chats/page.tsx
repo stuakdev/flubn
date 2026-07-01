@@ -1,6 +1,6 @@
 "use client";
 
-import InfluencerChats from "../../pages/influencer/Chats";
+import InfluencerChats from "@/components/pages/influencer/Chats";
 
 export default function Page() {
   return <InfluencerChats />;

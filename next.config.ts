@@ -9,11 +9,9 @@ const nextConfig: NextConfig = {
       },
     ],
   },
-  eslint: {
-    ignoreDuringBuilds: true,
-  },
+
   typescript: {
-    ignoreBuildErrors: true, // Just in case to ensure successful migration build
+    ignoreBuildErrors: true, 
   },
 };
 

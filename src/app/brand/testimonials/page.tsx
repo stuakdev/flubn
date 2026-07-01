@@ -1,6 +1,6 @@
 "use client";
 
-import BrandTestimonials from "../../pages/brand/Testimonials";
+import BrandTestimonials from "@/components/pages/brand/Testimonials";
 
 export default function Page() {
   return <BrandTestimonials />;

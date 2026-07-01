@@ -1,6 +1,6 @@
 "use client";
 
-import Pricing from "../pages/Pricing";
+import Pricing from "@/components/pages/Pricing";
 
 export default function Page() {
   return <Pricing />;

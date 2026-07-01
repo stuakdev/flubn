@@ -1,6 +1,6 @@
 "use client";
 
-import BrandAnalytics from "../../pages/brand/Analytics";
+import BrandAnalytics from "@/components/pages/brand/Analytics";
 
 export default function Page() {
   return <BrandAnalytics />;

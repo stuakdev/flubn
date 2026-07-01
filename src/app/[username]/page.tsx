@@ -1,6 +1,6 @@
 "use client";
 
-import InfluencerPublicProfile from "../pages/InfluencerPublicProfile";
+import InfluencerPublicProfile from "@/components/pages/InfluencerPublicProfile";
 
 export default function Page() {
   return <InfluencerPublicProfile />;

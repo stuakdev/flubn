@@ -1,6 +1,6 @@
 "use client";
 
-import BrandDashboard from "../pages/brand/Dashboard";
+import BrandDashboard from "@/components/pages/brand/Dashboard";
 
 export default function Page() {
   return <BrandDashboard />;

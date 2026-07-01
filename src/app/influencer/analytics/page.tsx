@@ -1,6 +1,6 @@
 "use client";
 
-import InfluencerAnalytics from "../../pages/influencer/Analytics";
+import InfluencerAnalytics from "@/components/pages/influencer/Analytics";
 
 export default function Page() {
   return <InfluencerAnalytics />;

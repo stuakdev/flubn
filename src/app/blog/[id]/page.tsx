@@ -1,6 +1,6 @@
 "use client";
 
-import BlogDetail from "../../pages/BlogDetail";
+import BlogDetail from "@/components/pages/BlogDetail";
 
 export default function Page() {
   return <BlogDetail />;
